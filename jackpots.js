@@ -1,21 +1,21 @@
 // Written by fetch-jackpots.js; rerun it to refresh.
 window.JACKPOTS = {
-  "fetchedAt": "2026-12-10T00:58:17.285Z",
+  "fetchedAt": "2026-12-11T03:38:11.685Z",
   "games": {
     "powerball": {
-      "lastDrawDate": "Mon, Dec 7, 2026",
-      "nextDrawDate": "Wed, Dec 9, 2026",
-      "nextDrawAt": "2026-12-10T03:59:00.000Z",
+      "lastDrawDate": "Wed, Dec 9, 2026",
+      "nextDrawDate": "Sat, Dec 12, 2026",
+      "nextDrawAt": "2026-12-13T03:59:00.000Z",
       "last": {
-        "annuity": 113000000,
-        "cash": 47500000
+        "annuity": 128000000,
+        "cash": 53900000
       },
       "next": {
-        "annuity": 126000000,
-        "cash": 53000000
+        "annuity": 20000000,
+        "cash": 8400000
       },
-      "estimatedTicketsSold": 8461538,
-      "fetchedAt": "2026-12-10T00:58:17.285Z"
+      "estimatedTicketsSold": null,
+      "fetchedAt": "2026-12-11T03:38:11.685Z"
     },
     "megamillions": {
       "lastDrawDate": "2026-12-08",
@@ -32,7 +32,7 @@ window.JACKPOTS = {
       "lastDrawJackpotWinners": 0,
       "estimatedTicketsSold": null,
       "prizeTableDrift": [],
-      "fetchedAt": "2026-12-10T00:58:17.285Z"
+      "fetchedAt": "2026-12-11T03:38:11.685Z"
     }
   }
 };
